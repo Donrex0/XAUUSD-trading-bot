@@ -1,0 +1,35 @@
+project:
+  symbol: XAUUSDm
+  timezone: UTC
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  logs: logs
+  models: models
+
+files:
+  1m: XAU_1m_data.csv
+  5m: XAU_5m_data.csv
+  15m: XAU_15m_data.csv
+  30m: XAU_30m_data.csv
+  1h: XAU_1h_data.csv
+  4h: XAU_4h_data.csv
+  1d: XAU_1d_data.csv
+  1w: XAU_1w_data.csv
+  1mo: XAU_1Month_data.csv
+
+trading:
+  base_timeframe: 1m
+  lot_size: 0.01
+  max_risk_per_trade_pct: 3.0
+  min_sl_pips: 25
+  max_sl_pips: 80
+  min_rr_ratio: 2.0
+  signal_score_threshold: 0.78
+  max_spread_pips: 4
+
+telegram:
+  enabled: false
+  bot_token: ""
+  chat_id: ""
